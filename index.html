@@ -1,0 +1,132 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Manos Mágicas – Creamos momentos inolvidables</title>
+  <meta name="description" content="Alquiler de mobiliario y vajilla, catering dulce y salado, y maquillaje artístico para tus eventos.">
+
+  <!-- Tipografías -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav">
+    <div class="nav__inner">
+      <a class="brand" href="#top">
+        <img src="https://via.placeholder.com/60" alt="Logo Manos Mágicas">
+        <span>Manos Mágicas</span>
+      </a>
+      <div class="nav__links">
+        <a href="#alquiler">Alquiler Soñado</a>
+        <a href="#dulce">Dulce Encanto</a>
+        <a href="#salado">Sabores que Enamoran</a>
+        <a href="#pintacaritas">Trazos de Fantasía</a>
+        <a href="#contacto">Contacto</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header id="top" class="hero">
+    <div class="carousel">
+      <div class="slide active" style="background-image:url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1600');"></div>
+      <div class="slide" style="background-image:url('https://images.unsplash.com/photo-1559339352-11d035aa65de?q=80&w=1600');"></div>
+      <div class="slide" style="background-image:url('https://images.unsplash.com/photo-1481833761820-0509d3217039?q=80&w=1600');"></div>
+      <div class="slide" style="background-image:url('https://images.unsplash.com/photo-1526265144050-4c1aa6a907cd?q=80&w=1600');"></div>
+    </div>
+    <div class="hero__overlay"></div>
+    <div class="hero__content">
+      <h1>Manos Mágicas</h1>
+      <p>“Creamos momentos inolvidables para tus eventos”</p>
+      <a class="btn btn--whatsapp" href="#" id="ctaHero">Pedir por WhatsApp</a>
+    </div>
+  </header>
+
+  <!-- SECCIONES -->
+  <section id="alquiler" class="section">
+    <h2>✨ Alquiler Soñado</h2>
+    <div class="grid">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1571731956672-c37283853c50?q=80&w=800" alt="Mesas redondas">
+        <h3>Mesas redondas</h3>
+        <p>Perfectas para tus celebraciones.</p>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1601046696197-42b4a1cd3e29?q=80&w=800" alt="Sillas">
+        <h3>Sillas</h3>
+        <p>Comodidad y elegancia.</p>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1560185127-6ed189bf02f4?q=80&w=800" alt="Vajilla">
+        <h3>Vajilla</h3>
+        <p>Copas, vasos, jarras y más.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="dulce" class="section pastel">
+    <h2>🍰 Dulce Encanto</h2>
+    <div class="grid">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1505253668822-42074d58a7c9?q=80&w=800" alt="Magdalenas">
+        <h3>Magdalenas</h3>
+        <p>Suaves y esponjosas.</p>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?q=80&w=800" alt="Donas">
+        <h3>Donas</h3>
+        <p>Dulces y coloridas.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="salado" class="section">
+    <h2>🥪 Sabores que Enamoran</h2>
+    <div class="grid">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092?q=80&w=800" alt="Pizzetas">
+        <h3>Pizzetas</h3>
+        <p>Pequeñas y sabrosas.</p>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1512058564366-c9e3f77e7e17?q=80&w=800" alt="Sandwiches">
+        <h3>Sándwiches</h3>
+        <p>Frescos y deliciosos.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="pintacaritas" class="section pastel">
+    <h2>🎨 Trazos de Fantasía</h2>
+    <p>Maquillaje artístico y pinta caritas para los más pequeños.</p>
+    <img src="https://images.unsplash.com/photo-1598454446428-0efb9b98dd2e?q=80&w=1200" alt="Pinta caritas" class="full-img">
+  </section>
+
+  <!-- CONTACTO -->
+  <section id="contacto" class="section">
+    <h2>📞 Contacto</h2>
+    <form id="contactForm">
+      <input type="text" placeholder="Tu nombre" required>
+      <input type="email" placeholder="Tu email" required>
+      <textarea placeholder="Tu mensaje" required></textarea>
+      <button type="submit">Enviar</button>
+    </form>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© <span id="year"></span> Manos Mágicas · Hecho con cariño ✨</p>
+  </footer>
+
+  <!-- Botón flotante -->
+  <a class="float-wa" id="floatWA" href="#">💬</a>
+
+  <!-- JS -->
+  <script src="js/app.js"></script>
+</body>
+</html>
